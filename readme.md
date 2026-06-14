@@ -65,14 +65,12 @@ python -m pytest test_cpy.py -v
 ## 文件结构
 
 ```
-├── cpy.py                    # 主程序（五种映射 + 分析 + 绘图）
-├── test_cpy.py               # 单元测试（40 个用例）
-├── requirements.txt          # Python 依赖
-├── report.tex                # 实验报告 LaTeX 源文件
-├── report.pdf                # 实验报告 PDF
-├── chaos_order_analysis.png  # 平均阶曲线图
+├── cpy.py                         # 主程序（五种映射 + 分析 + 绘图）
+├── test_cpy.py                    # 单元测试（40 个用例）
+├── requirements.txt               # Python 依赖
+├── chaos_order_analysis.png       # 平均阶曲线图
 ├── cycle_length_distribution.png  # 循环圈分布图
-└── seed_sensitivity.png      # 种子敏感性图
+└── seed_sensitivity.png           # 种子敏感性图
 ```
 
 ## 依赖
